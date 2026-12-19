@@ -1,0 +1,24 @@
+artifact_path: file:///C:/Users/rksha/OneDrive/Documents/futurense IIT FDE/Cohort-4-M6
+  Prototyping, Deployment & Consulting/Mini Projects/mlruns/1/models/m-c3d625e2f0cf44659a29bda7518a3af2/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.10.6
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.7.2
+    skops_trusted_types: null
+mlflow_version: 3.18.2
+model_id: m-c3d625e2f0cf44659a29bda7518a3af2
+model_size_bytes: 13865670
+model_uuid: m-c3d625e2f0cf44659a29bda7518a3af2
+prompts: null
+run_id: 8202b1cd6c2246e2a44932e980c5f5e2
+utc_time_created: '2026-12-19 17:47:02.985489'

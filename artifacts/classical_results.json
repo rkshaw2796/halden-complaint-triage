@@ -1,0 +1,83 @@
+{
+  "audit": {
+    "row_count": 20000,
+    "desk_share": {
+      "Credit reporting": 0.6043,
+      "Debt collection": 0.10945,
+      "Bank and transfers": 0.0986,
+      "Cards": 0.09,
+      "Mortgage": 0.0332,
+      "Student loan": 0.03085,
+      "Vehicle loan": 0.01885,
+      "Other lending": 0.01475
+    },
+    "majority_desk": "Credit reporting",
+    "majority_desk_accuracy": 0.6043,
+    "median_narrative_length": 790.0,
+    "p99_narrative_length": 4826.019999999997,
+    "xxxx_share": 0.8495,
+    "narratives_sharing_first_60_characters": 5174
+  },
+  "experiments": {
+    "classical_baseline": {
+      "accuracy": 0.86125,
+      "macro_f1": 0.7352925655518817,
+      "misroutes_per_1000": 139
+    },
+    "classical_balanced": {
+      "accuracy": 0.826,
+      "macro_f1": 0.7250225335245143,
+      "misroutes_per_1000": 174
+    },
+    "classical_bigrams": {
+      "accuracy": 0.84975,
+      "macro_f1": 0.6656683348293071,
+      "misroutes_per_1000": 150
+    },
+    "classical_stronger_regularization": {
+      "accuracy": 0.84975,
+      "macro_f1": 0.680725220912032,
+      "misroutes_per_1000": 150
+    }
+  },
+  "winner": "classical_baseline",
+  "classical_eval40": {
+    "accuracy": 0.625,
+    "macro_f1": 0.6205808080808081,
+    "misroutes_per_1000": 375
+  },
+  "drift": {
+    "accuracy": 0.826,
+    "macro_f1": 0.6571871941167956,
+    "misroutes_per_1000": 174,
+    "desk_share": {
+      "Credit reporting": 0.5355,
+      "Bank and transfers": 0.144,
+      "Debt collection": 0.135,
+      "Cards": 0.0965,
+      "Mortgage": 0.027,
+      "Vehicle loan": 0.0245,
+      "Other lending": 0.024,
+      "Student loan": 0.0135
+    },
+    "median_narrative_length": 965.0
+  },
+  "baseline_held_out": {
+    "accuracy": 0.86125,
+    "macro_f1": 0.7352925655518817,
+    "misroutes_per_1000": 139
+  },
+  "eval40_comparison": {
+    "classical": {
+      "accuracy": 0.625,
+      "macro_f1": 0.6205808080808081,
+      "misroutes_per_1000": 375
+    },
+    "llm": {
+      "accuracy": 0.7,
+      "macro_f1": 0.7010371572871573,
+      "misroutes_per_1000": 300
+    },
+    "note": "Both routers are scored on the same personal eval-40."
+  }
+}

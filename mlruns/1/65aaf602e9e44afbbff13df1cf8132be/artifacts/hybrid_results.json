@@ -1,0 +1,94 @@
+{
+  "chosen_threshold": 0.7,
+  "held_out_confidence_split": [
+    {
+      "threshold": 0.5,
+      "share_sent_to_llm": 0.12975,
+      "classical_accuracy_when_sure": 0.90807239299052,
+      "classical_accuracy_when_unsure": 0.5472061657032755
+    },
+    {
+      "threshold": 0.6,
+      "share_sent_to_llm": 0.21025,
+      "classical_accuracy_when_sure": 0.9338398227287116,
+      "classical_accuracy_when_unsure": 0.5885850178359097
+    },
+    {
+      "threshold": 0.7,
+      "share_sent_to_llm": 0.28875,
+      "classical_accuracy_when_sure": 0.9486818980667838,
+      "classical_accuracy_when_unsure": 0.6458874458874458
+    },
+    {
+      "threshold": 0.8,
+      "share_sent_to_llm": 0.38825,
+      "classical_accuracy_when_sure": 0.9636289333878219,
+      "classical_accuracy_when_unsure": 0.6999356084996781
+    },
+    {
+      "threshold": 0.9,
+      "share_sent_to_llm": 0.5365,
+      "classical_accuracy_when_sure": 0.9762675296655879,
+      "classical_accuracy_when_unsure": 0.7618825722273999
+    }
+  ],
+  "eval40": {
+    "classical_only": {
+      "llm_calls": 0,
+      "accuracy": 0.625,
+      "macro_f1": 0.6205808080808081,
+      "misroutes_per_1000": 375
+    },
+    "llm_only": {
+      "llm_calls": 40,
+      "accuracy": 0.7,
+      "macro_f1": 0.7010371572871573,
+      "misroutes_per_1000": 300
+    },
+    "hybrid_by_threshold": [
+      {
+        "threshold": 0.5,
+        "llm_calls": 14,
+        "accuracy": 0.725,
+        "macro_f1": 0.7267316017316018,
+        "misroutes_per_1000": 275
+      },
+      {
+        "threshold": 0.6,
+        "llm_calls": 21,
+        "accuracy": 0.7,
+        "macro_f1": 0.7010371572871573,
+        "misroutes_per_1000": 300
+      },
+      {
+        "threshold": 0.7,
+        "llm_calls": 22,
+        "accuracy": 0.7,
+        "macro_f1": 0.7010371572871573,
+        "misroutes_per_1000": 300
+      },
+      {
+        "threshold": 0.8,
+        "llm_calls": 27,
+        "accuracy": 0.7,
+        "macro_f1": 0.7010371572871573,
+        "misroutes_per_1000": 300
+      },
+      {
+        "threshold": 0.9,
+        "llm_calls": 33,
+        "accuracy": 0.7,
+        "macro_f1": 0.7010371572871573,
+        "misroutes_per_1000": 300
+      }
+    ],
+    "hybrid_chosen": {
+      "threshold": 0.7,
+      "llm_calls": 22,
+      "accuracy": 0.7,
+      "macro_f1": 0.7010371572871573,
+      "misroutes_per_1000": 300
+    }
+  },
+  "note": "LLM answers are the saved eval-40 answers; no new provider calls. Eval-40 has 40 complaints, so differences of one or two complaints are noise."
+}

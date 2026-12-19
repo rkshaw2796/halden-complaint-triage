@@ -1,0 +1,16 @@
+.venv/
+.venv*/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+
+# Staff-only and duplicate pack files: not part of the submission
+rubric.pdf
+faculty_notes.pdf
+ta_playbook.pdf
+halden_data_pack.zip
+
+# Trained model binaries (up to 249 MB each, over GitHub's 100 MB limit); run data stays in mlflow.db and mlruns
+mlruns/**/model.skops
